@@ -7,7 +7,7 @@ on:
 
 jobs:
   release:
-    if: ${{github.repository_owner == 'cloudflare'}}
+    if: ${{ github.repository_owner == 'cloudflare' }}
     name: Release
     runs-on: ubuntu-latest
     steps:
@@ -35,6 +35,9 @@ jobs:
       - name: Build
         run: npm run build
         working-directory: packages/wrangler
+
+      - name: Check for errors
+        run: npm run check
 
       - name: Create Version PR or Publish to NPM
         id: changesets
