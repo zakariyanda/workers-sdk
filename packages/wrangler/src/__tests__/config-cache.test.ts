@@ -1,4 +1,6 @@
+import { mkdirSync } from "node:fs";
 import { getConfigCache, saveToConfigCache } from "../config-cache";
+import { mockConsoleMethods } from "./helpers/mock-console";
 import { runInTempDir } from "./helpers/run-in-tmp";
 
 interface PagesConfigCache {
@@ -8,6 +10,10 @@ interface PagesConfigCache {
 
 describe("config cache", () => {
 	runInTempDir();
+	mockConsoleMethods();
+	beforeEach(() => {
+		mkdirSync("node_modules");
+	});
 
 	const pagesConfigCacheFilename = "pages-config-cache.json";
 
