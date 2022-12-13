@@ -5,6 +5,8 @@
 		"module": "CommonJS",
 		"lib": ["ES2020"],
 		"types": ["jest", "node"],
-		"moduleResolution": "node"
-	}
+		"moduleResolution": "node",
+		"noEmit": true
+	},
+	"include": ["tests"]
 }
