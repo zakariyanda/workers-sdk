@@ -1,7 +1,7 @@
 ---
-"@cloudflare/cli": minor
-"create-cloudflare": minor
 "wrangler": minor
 ---
 
-Add wrangler cloudchamber. @cloudflare/cli contains more components to support these sets of commands. Move processArguments outside C3.
+Added `wrangler cloudchamber` commands
+
+See [#4310](https://github.com/cloudflare/workers-sdk/pull/4310) for more details.
