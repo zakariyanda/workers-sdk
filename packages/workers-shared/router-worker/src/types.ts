@@ -11,11 +11,6 @@ export interface ColoMetadata {
 	coloTier: number;
 }
 
-export interface UnsafePerformanceTimer {
-	readonly timeOrigin: number;
-	now: () => number;
-}
-
 export interface ReadyAnalyticsEvent {
 	accountId?: number;
 	indexId?: string;
